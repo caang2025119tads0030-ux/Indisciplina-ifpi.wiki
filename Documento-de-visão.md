@@ -1,9 +1,9 @@
 ## 1. Escopo do Projeto
-Delimitar as características do projeto. O sistema proposto tem como finalidade registrar, organizar e acompanhar infrações cometidas pelos estudantes, oferecendo acesso às informações para coordenação, professores, direção e responsáveis.
-Cada usuário terá um nível de permissão específico. O aluno visualizará apenas seus próprios registros; já a coordenação terá acesso completo ao sistema.
-O login será feito via CPF. Caso um menor de idade tente acessar, o responsável será notificado imediatamente por e-mail.
+O sistema tem como objetivo regsitar, as advetencia cometidas por alunos o sistema vai notificar  atráves via email ou aplicativo.
+O objetivo é promover maior transparérincia responsabilidade de uma forma onde haja engajamento familiar no processo educativo.
 
 ## 2. Problema
+##2.1 Instruçao do Problema
 
 O problema atual está relacionado ao modo lento, manual e desorganizado como as infrações dos estudantes são registradas.
 
@@ -12,13 +12,11 @@ Além disso, fica difícil controlar quantas infrações cada aluno já cometeu 
 
 ## 2.1 Instrução do Problema
 
-| *O problema é* | *Descrevendo o problema* |
-|------------------|-----------------------------|
-| O processo é demorado, com várias etapas até a documentação chegar aos responsáveis. | A coordenação fica sobrecarregada, pois tudo é feito manualmente: registrar no SUAP, imprimir, levar para assinar, devolver ao aluno e avisar aos pais. Isso torna o processo lento e desorganizado. |
-
-| *O que acontece* | *Quem afeta e o que afeta* |
-|--------------------|------------------------------|
-| A coordenação precisa registrar, imprimir, coletar assinatura, entregar ao aluno e depois ao pai, além de organizar reunião e ata. | Afeta a coordenação (sobrecarga), os pais (demora para serem avisados) e o aluno (às vezes é penalizado sem ter sido notificado a tempo). |
+| Problema é |A falta de um sistema eficiente e automatizado para registrar as advetencias|
+|---|---|
+| Oque afeta| Os professores e os pais, dificuldando o acompanhamento do comportamento dos alunos |
+| O impacto do problema è | Os atrasos na comunicação, falta de envolvimento do pais |
+| Uma solução seria | Criar um sistema digital onde possa registrar as adiventencias e envie as notificações para os pais |
 
 | Problema | Descrição |
 |----------|-----------|
