@@ -18,19 +18,14 @@ Além disso, fica difícil controlar quantas infrações cada aluno já cometeu 
 | O impacto do problema è | Os atrasos na comunicação, falta de envolvimento do pais |
 | Uma solução seria | Criar um sistema digital onde possa registrar as adiventencias e envie as notificações para os pais |
 
+## 2.2 Problemas a serem resolvidos
 | Problema | Descrição |
 |----------|-----------|
-| Demora da infração chegar ao pai. | As infrações demoram muito até o aluno saber da postura, e até lá outra infração será documentada. |
-| Muita burocracia | Amontoando uma papelada. |
-| Muita demanda de infrações uma perto da outra. | Pelo fato da demora, as outras infrações vão chegando. |
+| Demora da adivetencias chegar aos pais. | As infrações demoram muito até o aluno saber da postura, e até lá outra infração será documentada. |
+| São muitas burocracia | Documentação ocumulada
+. |
+| São muitas adivetencias uma perto da outra. | Pelo fato da demora, as outras adivetencias vão chegando. |
 
-## 2.2 problemas as seres resolvidos
-| Parte Interessada | Descrição |
-|-------------------|-----------|
-| Coordenador | O coordenador terá acesso total. |
-| Demais setores | Poderão ver a documentação e receberem chamadas. |
-| Os pais | Serão notificados da reunião. |
-| Equipe pedagógica | Poderá ver a documentação. |
 
 ### 3.1 Usuários
 
