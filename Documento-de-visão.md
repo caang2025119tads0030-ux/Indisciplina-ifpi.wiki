@@ -1,14 +1,16 @@
 ## 1. Escopo do Projeto
-O sistema tem como objetivo regsitar, as advetencia cometidas por alunos o sistema vai notificar  atráves via email ou aplicativo.
+O sistema tem como objetivo regsitar, as infraçães cometidas por alunos ele vai notificar atráves de via email ou aplicativo.
 O objetivo é promover maior transparérincia responsabilidade de uma forma onde haja engajamento familiar no processo educativo.
 
-## 2. Problema
-##2.1 Instruçao do Problema
+## 2 Problema
+## 2.1 Instrução do Problema
 
 O problema atual está relacionado ao modo lento, manual e desorganizado como as infrações dos estudantes são registradas.
 
+As demandas são muito alta não conseguindo comunicar aos pais a tempo.
+
 A coordenação e a direção dependem de documentos físicos que precisam ser assinados e entregues pessoalmente, o que gera atrasos e perda de informações.
-Além disso, fica difícil controlar quantas infrações cada aluno já cometeu e quando ele deve ser penalizado, já que tudo é feito em papéis.
+Além disso, fica difícil controlar quantas infrações de cada aluno e não tem como saber qual infração deve receber e quando ele deve ser penalizado, já que tudo é feito em papéis.
 
 ## 2.1 Instrução do Problema
 
@@ -16,12 +18,12 @@ Além disso, fica difícil controlar quantas infrações cada aluno já cometeu 
 |---|---|
 | Oque afeta| Os professores e os pais, dificuldade o acompanhamento do comportamento dos alunos |
 | O impacto do problema è | Os atrasos na comunicação, falta de envolvimento do pais |
-| Uma solução seria | Criar um sistema digital onde possa registrar as adiventencias e envie as notificações para os pais |
+| Uma solução seria | Criar um sistema digital onde possa registrar as infra e envie as notificações para os pais |
 
 ## 2.2 Problemas a serem resolvidos
 | Problema | Descrição |
 |----------|-----------|
-| Demora da adivetencias chegar aos pais. | As infrações demoram muito até o aluno saber da postura, e até lá outra infração será documentada. |
+| Demora da adiventencias chegar aos pais. | As infrações demoram muito até o aluno saber da postura, e até lá outra infração será documentada. |
 | São muitas burocracia | Documentação ocumulada |
 | São muitas adivetencias uma perto da outra. | Pelo fato da demora, as outras adivetencias vão chegando. |
 
@@ -29,7 +31,7 @@ Além disso, fica difícil controlar quantas infrações cada aluno já cometeu 
 
 | Usuário     | Descrição |
 |-------------|-----------|
-| Coordenador | Permite que ao coordenador que registtre uma ocorrencia com a data. |
+| Coordenador | Permite que ao coordenador que registre uma ocorrência com a data. |
 | Setores     | Consulta. |
 | Pais        | Serão notificados e poderão apertar um botão estou ciente para confirmar que receberam no e-mail. |
 
@@ -54,3 +56,6 @@ O sistema permitirá o registro, acompanhamento, controle, troca de comunicaçã
 | Controle               | O coordenador poderia ter o controle do andamento quanto aos demais setores. |
 | Comunicação            | Os setores poderiam se comunicar com o coordenador e tirar dúvidas.       |
 | Botão                  | O pai poderá clicar, assim confirmando que já sabe da situação.           |
+
+# 6. Casos de uso
+# 6.1 Diagrama de Casos de Uso
