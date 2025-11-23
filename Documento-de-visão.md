@@ -41,7 +41,7 @@ Este software terá o objetivo de controlar as situações acadêmicas de forma 
 
 ## 4.1 Perspectiva do Produto
 
-Ele vai funcionar como um complemento para que o coordenador não fique sobrecarregado e as demandas sejam resolvidas mais rapidamente.
+Ele vai funcionar como um complemento para que o coordenador não fique sobrecarregado e as demandas sejam resolvidas mais rapidamente e que os pai possam acompanhar a situação académica dos filhos de perto.
 
 ## 4.2 Resumo dos Recursos
 
