@@ -58,7 +58,8 @@ O sistema permitirá o registro, acompanhamento, controle, troca de comunicaçã
 | Botão                  | O pai poderá clicar, assim confirmando que já sabe da situação.           |
 
 # 6. Casos de uso
-# 6.1 Diagrama de Casos de Uso
+## 6.1 Diagrama de Casos de Uso
+![Diagrama dos casos de usos das indisciplinas](https://github.com/caang2025119tads0030-ux/Indisciplina-ifpi/blob/aa30c87098e5c230790fa672320e9b0bd1a1ee44/diagrama.png)
 
 
 # 7 Restrições
