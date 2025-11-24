@@ -64,8 +64,8 @@ O sistema permitirá o registro, acompanhamento, controle, troca de comunicaçã
 
 # 7 Restrições
 # 7.1 Restrições de Design
-# Interface responsiva e acessível
-# Compatibilidade com navegadores modernos.
+Interface responsiva e acessível
+Compatibilidade com navegadores modernos.
 
 # 7.2 Restrições de Segurança
 Acesso restrito por perfil de usuário
