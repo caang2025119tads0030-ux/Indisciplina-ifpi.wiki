@@ -1,6 +1,6 @@
 ## 1. Escopo do Projeto
-O sistema tem como objetivo regsitar, as infraçães cometidas por alunos ele vai notificar atráves de via email ou aplicativo.
-O objetivo é promover maior transparérincia responsabilidade de uma forma onde haja engajamento familiar no processo educativo.
+O sistema tem como objetivo registrar, as advertência cometidas por alunos ele vai notificar os responsáveis através de via e-mail ou aplicativo.
+O objetivo é promover maior transparência responsabilidade de uma forma onde haja engajamento familiar no processo educativo.
 
 ## 2 Problema
 ## 2.1 Instrução do Problema
@@ -14,7 +14,7 @@ Além disso, fica difícil controlar quantas infrações de cada aluno e não te
 
 ## 2.1 Instrução do Problema
 
-| Problema é |A falta de um sistema eficiente e automatizado para registrar as advetencias|
+| Problema é |A falta de um sistema eficiente e automatizado para registrar as advertência|
 |---|---|
 | Oque afeta| Os professores e os pais, dificuldade o acompanhamento do comportamento dos alunos |
 | O impacto do problema è | Os atrasos na comunicação, falta de envolvimento do pais |
@@ -23,9 +23,9 @@ Além disso, fica difícil controlar quantas infrações de cada aluno e não te
 ## 2.2 Problemas a serem resolvidos
 | Problema | Descrição |
 |----------|-----------|
-| Demora da adiventencias chegar aos pais. | As infrações demoram muito até o aluno saber da postura, e até lá outra infração será documentada. |
-| São muitas burocracia | Documentação ocumulada |
-| São muitas adivetencias uma perto da outra. | Pelo fato da demora, as outras adivetencias vão chegando. |
+| Demora da advertência chegar aos pais. | As infrações demoram muito até o aluno saber da postura, e até lá outra infração será documentada. |
+| São muitas burocracia | Documentação acumulada |
+| São muitas advertência uma perto da outra. | Pelo fato da demora, as outras advertência vão chegando. |
 
 ### 3.1 Usuários
 
