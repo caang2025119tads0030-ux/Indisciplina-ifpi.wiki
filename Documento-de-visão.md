@@ -59,3 +59,15 @@ O sistema permitirá o registro, acompanhamento, controle, troca de comunicaçã
 
 # 6. Casos de uso
 # 6.1 Diagrama de Casos de Uso
+
+
+# 7 Restrições
+# 7.1 Restrições de Design
+## Interface responsiva e acessivel
+
+# 7.2 Restrições de Segurança
+Acesso restrito por perfil de usuàrio
+
+# 7.3 Restrições de Metodologia
+## Metodologia ágil
+Github(versão), figma(protótipos).
