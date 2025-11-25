@@ -59,8 +59,8 @@ O sistema permitirá o registro, acompanhamento, controle, troca de comunicaçã
 
 # 6. Casos de uso
 ## 6.1 Diagrama de Casos de Uso
-![Diagrama dos casos de usos das indisciplinas](https://github.com/caang2025119tads0030-ux/Indisciplina-ifpi/blob/aa30c87098e5c230790fa672320e9b0bd1a1ee44/diagrama.png)
 
+![Diagrama sem nome](https://github.com/user-attachments/assets/7d379b00-fb6c-4ef5-bd0c-d16babd2a607)
 
 # 7 Restrições
 # 7.1 Restrições de Design
