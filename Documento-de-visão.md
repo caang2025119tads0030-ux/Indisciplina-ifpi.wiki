@@ -32,7 +32,7 @@ Além disso, fica difícil controlar quantas infrações de cada aluno e não te
 | Usuário     | Descrição |
 |-------------|-----------|
 | Coordenador | Permite que ao coordenador que registre uma ocorrência com a data. |
-| Setores     | Consulta. |
+| Setores     | Consulta o històrico. |
 | Pais        | Serão notificados e poderão apertar um botão estou ciente para confirmar que receberam no e-mail. |
 
 ## 4. Visão Geral do Produto
