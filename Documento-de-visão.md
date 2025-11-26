@@ -62,6 +62,10 @@ O sistema permitirá o registro, acompanhamento, controle, troca de comunicaçã
 
 ![Diagrama sem nome](https://github.com/user-attachments/assets/7d379b00-fb6c-4ef5-bd0c-d16babd2a607)
 
+## 6.2 Fluxo de casos de Uso
+![fluxograma](https://github.com/user-attachments/assets/e026c5b5-a2e8-48de-ad8e-1baac34ea94d)
+
+
 # 7 Restrições
 # 7.1 Restrições de Design
 Interface responsiva e acessível
