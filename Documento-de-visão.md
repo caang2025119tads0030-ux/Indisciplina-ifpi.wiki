@@ -60,10 +60,14 @@ O sistema permitirá o registro, acompanhamento, controle, troca de comunicaçã
 # 6. Casos de uso
 ## 6.1 Diagrama de Casos de Uso
 
-![Diagrama sem nome](https://github.com/user-attachments/assets/7d379b00-fb6c-4ef5-bd0c-d16babd2a607)
+![Diagrama Novo](https://github.com/user-attachments/assets/03e99d9e-e93e-41ed-8a8b-9340d149f107)
 
-## 6.2 Fluxo de casos de Uso
-![fluxograma](https://github.com/user-attachments/assets/e026c5b5-a2e8-48de-ad8e-1baac34ea94d)
+
+## 6.2 F
+![Diagrama Novo](https://github.com/user-attachments/assets/dbfdcfe8-ca35-4e43-9dac-c6440cc394f9)
+luxo de casos de Uso
+
+
 
 
 # 7 Restrições
