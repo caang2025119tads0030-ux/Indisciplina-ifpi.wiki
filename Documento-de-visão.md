@@ -58,12 +58,11 @@ O sistema permitirá o registro, acompanhamento, controle, troca de comunicaçã
 | Botão                  | O pai poderá clicar, assim confirmando que já sabe da situação.           |
 
 # 6. Casos de uso
-## 6.1 Diagrama de Casos de Uso
 
 ![Diagrama Novo](https://github.com/user-attachments/assets/03e99d9e-e93e-41ed-8a8b-9340d149f107)
 
 
-## 6.2 F
+## 6.1 Diagrama de Casos de Uso
 ![Diagrama Novo](https://github.com/user-attachments/assets/dbfdcfe8-ca35-4e43-9dac-c6440cc394f9)
 luxo de casos de Uso
 
