@@ -58,17 +58,12 @@ O sistema permitirá o registro, acompanhamento, controle, troca de comunicaçã
 | Botão                  | O pai poderá clicar, assim confirmando que já sabe da situação.           |
 
 # 6. Casos de uso
-
-![Diagrama Novo](https://github.com/user-attachments/assets/03e99d9e-e93e-41ed-8a8b-9340d149f107)
-
-
-# 6.1 Diagrama de Classe
-
-
+![Diagrama Novo1](https://github.com/user-attachments/assets/2c8310da-b515-4679-aa25-d79d67aa5b0a)
 
 
 
 # 7 Restrições
+
 # 7.1 Restrições de Design
 Interface responsiva e acessível
 Compatibilidade com navegadores modernos.
