@@ -62,7 +62,7 @@ O sistema permitirá o registro, acompanhamento, controle, troca de comunicaçã
 ![Diagrama Novo](https://github.com/user-attachments/assets/03e99d9e-e93e-41ed-8a8b-9340d149f107)
 
 
-## 6.1 Diagrama de Classe
+# 6.1 Diagrama de Classe
 
 
 
