@@ -60,7 +60,9 @@ O sistema permitirá o registro, acompanhamento, controle, troca de comunicaçã
 # 6. Casos de uso
 ![Diagrama Novo1](https://github.com/user-attachments/assets/2c8310da-b515-4679-aa25-d79d67aa5b0a)
 
+# 6.1 Diagrama de classe
 
+![Diagrama cardinalidade2](https://github.com/user-attachments/assets/cb49701c-026a-4d6a-aab2-1e2aee4e72ba)
 
 # 7 Restrições
 
