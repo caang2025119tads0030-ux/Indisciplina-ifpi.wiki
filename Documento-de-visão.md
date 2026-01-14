@@ -62,7 +62,8 @@ O sistema permitirá o registro, acompanhamento, controle, troca de comunicaçã
 
 # 6.1 Diagrama de classe
 
-![Diagrama cardinalidade2](https://github.com/user-attachments/assets/cb49701c-026a-4d6a-aab2-1e2aee4e72ba)
+![Diagrama cardinalidade](https://github.com/user-attachments/assets/afe1e82d-f49a-4c30-a4a6-0f697cd437ca)
+
 
 # 7 Restrições
 
