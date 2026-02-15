@@ -47,15 +47,15 @@ Ele vai funcionar como um complemento para que o coordenador não fique sobrecar
 
 O sistema funcionará como uma ferramenta de apoio à coordenação escolar, reduzindo burocracia e agilizando o fluxo disciplinar.
 
-# 5. Recursos do Produto (Funcionalidades)
+# 5. Requisitos Funcionais
 
 | Recurso                | Descrição                                                                 |
 |------------------------|---------------------------------------------------------------------------|
-| Registrar ocorrência   | O coordenador poderá registrar as ocorrências.                            |
-| Notificar              | Os pais seriam notificados da situação.                                   |
-| Controle               | O coordenador poderia ter o controle do andamento quanto aos demais setores. |
-| Comunicação            | Os setores poderiam se comunicar com o coordenador e tirar dúvidas.       |
-| Botão                  | O pai poderá clicar, assim confirmando que já sabe da situação.           |
+| RF01  | O sistema deve permitir o cadastro de alunos..                            |
+| RF02 | O sistema deve permitir o cadastro de responsáveis vinculados ao aluno |
+| RF03 | O coordenador deve poder registrar uma infração informando data, descrição e tipo. |
+| RF04 | O sistema deve permitir consultar o histórico de infrações por aluno.       |
+| RF05 | O coordenador deve poder definir uma penalidade associada à infração.           |
 
 # 6. Casos de uso
 ![Diagrama Novo1](https://github.com/user-attachments/assets/2c8310da-b515-4679-aa25-d79d67aa5b0a)
