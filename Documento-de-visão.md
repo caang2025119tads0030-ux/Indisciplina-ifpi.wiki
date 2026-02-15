@@ -57,7 +57,7 @@ O sistema funcionará como uma ferramenta de apoio à coordenação escolar, red
 | RF04 | O sistema deve permitir consultar o histórico de infrações por aluno.       |
 | RF05 | O coordenador deve poder definir uma penalidade associada à infração.           |
 
-6. Requisitos não Funcionais
+# 6. Requisitos não Funcionais
 
 | Código         | Requisito                                                                 |
 |------------------------|---------------------------------------------------------------------------|
