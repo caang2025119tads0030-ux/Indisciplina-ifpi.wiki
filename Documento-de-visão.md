@@ -59,7 +59,7 @@ O sistema funcionará como uma ferramenta de apoio à coordenação escolar, red
 
 6. Requisitos não Funcionais
 
-| Recurso                | Requisito                                                                 |
+| Código         | Requisito                                                                 |
 |------------------------|---------------------------------------------------------------------------|
 | RF01  | O sistema deve possuir interface responsiva..                            |
 | RF02 | Deve ser compatível com navegadores modernos. |
@@ -71,21 +71,20 @@ O sistema funcionará como uma ferramenta de apoio à coordenação escolar, red
 # 6. Casos de uso
 ![Diagrama Novo1](https://github.com/user-attachments/assets/2c8310da-b515-4679-aa25-d79d67aa5b0a)
 
-# 6.1 Diagrama de classe
 
-![Diagrama cardinalidade](https://github.com/user-attachments/assets/afe1e82d-f49a-4c30-a4a6-0f697cd437ca)
+# 7. Restrições
 
-
-# 7 Restrições
-
-# 7.1 Restrições de Design
+# 8.1 Restrições de Design
 Interface responsiva e acessível
 Compatibilidade com navegadores modernos.
 
-# 7.2 Restrições de Segurança
-Acesso restrito por perfil de usuário
+# 8.2 Restrições de Segurança
 
-# 7.3 Restrições de Metodologia
-GitHub para controle de versão.
+Autenticação por login e senha
+Controle de permissões por perfil
 
-Figma para prototipação.
+# 8.3 Restrições de Metodologia
+
+Uso do GitHub para controle de versão
+Uso do Figma para prototipação
+Modelagem baseada em UML
