@@ -45,7 +45,7 @@ Ele vai funcionar como um complemento para que o coordenador não fique sobrecar
 
 ## 4.2 Resumo dos Recursos
 
-O sistema permitirá o registro, acompanhamento, controle, troca de comunicação quanto às documentações e confirmação.
+O sistema funcionará como uma ferramenta de apoio à coordenação escolar, reduzindo burocracia e agilizando o fluxo disciplinar.
 
 # 5. Recursos do Produto (Funcionalidades)
 
