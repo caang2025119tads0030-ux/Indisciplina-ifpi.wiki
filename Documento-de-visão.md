@@ -57,6 +57,17 @@ O sistema funcionará como uma ferramenta de apoio à coordenação escolar, red
 | RF04 | O sistema deve permitir consultar o histórico de infrações por aluno.       |
 | RF05 | O coordenador deve poder definir uma penalidade associada à infração.           |
 
+6. Requisitos não Funcionais
+
+| Recurso                | Requisito                                                                 |
+|------------------------|---------------------------------------------------------------------------|
+| RF01  | O sistema deve possuir interface responsiva..                            |
+| RF02 | Deve ser compatível com navegadores modernos. |
+| RF03 | O acesso deve ser restrito por perfil de usuário.. |
+| RF04 | O sistema deve garantir segurança e confidencialidade dos dados.       |
+| RF05 | O sistema deve registrar logs de acesso e ações realizadas..           |
+
+
 # 6. Casos de uso
 ![Diagrama Novo1](https://github.com/user-attachments/assets/2c8310da-b515-4679-aa25-d79d67aa5b0a)
 
